@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile/assets/banner.webp" alt="Naiwa Studio — 一只奶蛙，一整个宇宙" width="100%">
+  <img src="assets/banner.webp" alt="Naiwa Studio — 一只奶蛙，一整个宇宙" width="100%">
 </p>
 
 <h1 align="center">NAIWA STUDIO · 奶蛙工作室</h1>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="profile/assets/verse-demo.gif" alt="NaiWa Verse home page: laughing frog loop, starfield and live archive counters" width="82%">
+  <img src="assets/verse-demo.gif" alt="NaiWa Verse home page: laughing frog loop, starfield and live archive counters" width="82%">
 </p>
 
 ## 🌏 Welcome / 欢迎 / ようこそ
@@ -31,13 +31,13 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/NaiwaStudio/NaiWa-Verse"><img src="profile/assets/verse-home.webp" alt="NaiWa Verse home page" width="100%"></a>
+  <a href="https://github.com/NaiwaStudio/NaiWa-Verse"><img src="assets/verse-home.webp" alt="NaiWa Verse home page" width="100%"></a>
   <h3><a href="https://github.com/NaiwaStudio/NaiWa-Verse">NaiWa-Verse · 奶蛙宇宙</a></h3>
   <p>A fan-run star atlas of Naiwa and the Naiwa family: <b>2,253 assets · 13 constellations · 230 GitHub friends</b>, an origin chronicle, provenance cards and 8 interactive pages.</p>
   <p><a href="https://naiwa-verse.pages.dev/"><b>🌌 Open the archive →</b></a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/NaiwaStudio/NaiWa-Wallpaper"><img src="profile/assets/wallpaper-home.webp" alt="NaiWa Wallpaper landing page" width="100%"></a>
+  <a href="https://github.com/NaiwaStudio/NaiWa-Wallpaper"><img src="assets/wallpaper-home.webp" alt="NaiWa Wallpaper landing page" width="100%"></a>
   <h3><a href="https://github.com/NaiwaStudio/NaiWa-Wallpaper">NaiWa-Wallpaper · 奶蛙壁纸</a></h3>
   <p>Put Naiwa on your browser and desktop: <b>135 bundled wallpapers</b>, Chrome / Edge MV3 new-tab extension, Windows / Linux desktop client, fully offline and private.</p>
   <p><a href="https://naiwawallpaper.pages.dev/download"><b>⬇️ Download →</b></a> · <a href="https://naiwa-wallpaper.pages.dev/">Live preview</a></p>
@@ -45,13 +45,13 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-  <a href="https://github.com/NaiwaStudio/naiwa"><img src="profile/assets/naiwa-cover.webp" alt="The Binding of Naiwa cover art" width="100%"></a>
+  <a href="https://github.com/NaiwaStudio/naiwa"><img src="assets/naiwa-cover.webp" alt="The Binding of Naiwa cover art" width="100%"></a>
   <h3><a href="https://github.com/NaiwaStudio/naiwa">naiwa · 奶蛙的结合</a></h3>
   <p>A fan-made pixel roguelike inspired by <i>The Binding of Isaac</i>: <b>5 chapters, 27 items, 5 companions, 5 bosses</b>, three quality tiers and 525 automated tests. Plays in your browser.</p>
   <p><a href="https://naiwastudio.github.io/naiwa/"><b>🎮 Play now →</b></a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/NaiwaStudio/naiwa-pixel-stickers"><img src="profile/assets/pixel-family.webp" alt="Naiwa pixel family lineup" width="100%"></a>
+  <a href="https://github.com/NaiwaStudio/naiwa-pixel-stickers"><img src="assets/pixel-family.webp" alt="Naiwa pixel family lineup" width="100%"></a>
   <h3><a href="https://github.com/NaiwaStudio/naiwa-pixel-stickers">naiwa-pixel-stickers · 奶家族像素表情包</a></h3>
   <p>A Codex Skill for making <b>240 × 240 animated WeChat pixel stickers</b> of the Naiwa family — model sheets, motion rhythm notes, export checks and visual baselines included.</p>
   <p><a href="https://github.com/NaiwaStudio/naiwa-pixel-stickers"><b>✨ Make a sticker →</b></a></p>
@@ -63,7 +63,7 @@
 
 | NaiWa-Wallpaper | naiwa | naiwa-pixel-stickers |
 | --- | --- | --- |
-| <img src="profile/assets/wallpaper-demo.gif" alt="New-tab preview switching wallpapers" width="100%"> | <img src="profile/assets/naiwa-demo.gif" alt="Starting a run in The Binding of Naiwa" width="100%"> | <img src="profile/assets/pixel-demo.gif" alt="Animated pixel sticker examples" width="100%"> |
+| <img src="assets/wallpaper-demo.gif" alt="New-tab preview switching wallpapers" width="100%"> | <img src="assets/naiwa-demo.gif" alt="Starting a run in The Binding of Naiwa" width="100%"> | <img src="assets/pixel-demo.gif" alt="Animated pixel sticker examples" width="100%"> |
 
 ## ⭐ Why follow
 
